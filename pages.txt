@@ -1,0 +1,19 @@
+Project Slip - File Structure Overview
+
+1. index.php
+The main user interface. Contains a clear, minimal drag-and-drop form crafted with HTML and styled via `style.css`. It accepts the sender email, recipient email, and physical file, bridging them to the backend process.
+
+2. style.css 
+The stylesheet dictating the thematic "Crimson & Ivory" aesthetic. Employs vanilla CSS defining variables, flexbox layouts, hover states, and smooth typography (`Playfair Display` and `Arial`).
+
+3. transfer.php
+The transaction engine. This script receives form data, establishes a MySQL connection to log transfer attempts (successes and failures), processes the physical uploaded file, and initiates an email delivery attempt, preferably via PHPMailer logic inside the script.
+
+4. setup.sql
+The baseline database blueprint ensuring the relational database has the required schema if one chooses to initialize SQL manually before transferring.
+
+5. Readme.md
+The standard documentation conveying the "Slip" concept summary and providing quick-start deployment instructions for a college lab context.
+
+6. pages.txt
+This very file. Elaborates on the scope and responsibility of every technical asset in the project.
